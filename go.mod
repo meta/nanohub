@@ -1,6 +1,6 @@
 module github.com/micromdm/nanohub
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/alexedwards/flow v0.0.0-20220806114457-cf11be9e0e03
@@ -23,5 +23,5 @@ require (
 	github.com/smallstep/pkcs7 v0.2.1 // indirect
 	golang.org/x/crypto v0.33.0 // indirect
 	golang.org/x/net v0.34.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
